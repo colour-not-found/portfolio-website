@@ -1,0 +1,196 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>colour_not_found — Selected works</title>
+  <meta name="description" content="Design portfolio — selected works.">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/works/kosmiczny-zakatek/thumbnail.webp" as="image" fetchpriority="high">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b44747'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <script defer src="../js/site.js"></script>
+  <script defer src="../js/colour.js"></script>
+  <script defer src="../js/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+
+    <header class="site-header" data-header>
+      <a class="logo" href="index.html" aria-label="colour_not_found — home" data-logo>colour_not_found</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" data-menu-toggle>
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <div class="site-menu" id="site-menu" data-site-menu>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+            <li><a class="nav-link" href="playground.html">Playground</a></li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li class="contact">
+              <button class="nav-link" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="contact-pop" data-contact-toggle>Contact</button>
+              <div class="contact-pop" id="contact-pop" role="dialog" aria-label="Contact" data-open="false" data-contact-pop>
+                <p class="contact-pop__label">Get in touch</p>
+                <div class="contact-pop__row">
+                  <a href="mailto:colournotfound@proton.me" data-contact-email>colournotfound@proton.me</a>
+                  <button class="chip" type="button" data-copy="colournotfound@proton.me" data-label-copied="Copied">Copy</button>
+                </div>
+                <div class="contact-pop__row">
+                  <a href="#">Behance</a>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="lang" role="group" aria-label="Language">
+          <a href="../index.html" lang="pl" hreflang="pl">PL</a>
+          <a href="index.html" lang="en" hreflang="en" aria-current="true">EN</a>
+        </div>
+      </div>
+    </header>
+
+    <!--
+      Selected works — vertical flow of panoramic (16:9) project cards.
+      - Interactive project: <article class="work work--interactive" data-work data-glow="#hex">
+        Clicking the thumbnail or text opens its case-study page in the same tab.
+      - NDA project: <article class="work work--nda" data-work> (grayed, non-clickable).
+    -->
+    <main id="main" class="works">
+      <section class="works__intro" aria-label="Introduction">
+        <h1 class="works__claim">I design clear web interfaces and distinctive visual identities — always centred on the people using them.</h1>
+        <a class="works__more" href="about.html">More about me <span aria-hidden="true">→</span></a>
+      </section>
+
+      <ul class="works__list">
+        <li>
+          <article class="work work--interactive" data-work data-glow="#b58d52">
+            <a class="work__frame" href="project-01.html" aria-label="Open Kosmiczny Zakątek">
+              <div class="work__glow" aria-hidden="true"></div>
+              <div class="work__media">
+                <img class="work__thumb" src="../assets/works/kosmiczny-zakatek/thumbnail.webp" alt="Kosmiczny Zakątek — symbol over sunrise meadow" width="1600" height="900" fetchpriority="high" decoding="async">
+                <span class="work__cta">Open <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+            <div class="work__meta">
+              <div class="work__head">
+                <h2 class="work__title"><a class="work__link" href="project-01.html">Kosmiczny Zakątek</a></h2>
+                <ul class="tags">
+                  <li>Identity</li>
+                  <li>Packaging</li>
+                  <li>Volunteer</li>
+                </ul>
+              </div>
+              <p class="work__desc">Volunteer visual identity and packaging for a local Polish Country Housewives’ Circle — blending Podlasie double-weave heritage with their village’s “Cosmic” nickname.</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="work work--interactive" data-work data-glow="#2ee6a6">
+            <a class="work__frame" href="project-02.html" aria-label="Open PLANET AQUA">
+              <div class="work__glow" aria-hidden="true"></div>
+              <div class="work__media">
+                <img class="work__thumb" src="../assets/works/aquaplanet/thumbnail.webp" alt="PLANET AQUA — responsive landing page visual" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="work__cta">Open <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+            <div class="work__meta">
+              <div class="work__head">
+                <h2 class="work__title"><a class="work__link" href="project-02.html">PLANET AQUA</a></h2>
+                <ul class="tags">
+                  <li>Web Design</li>
+                  <li>HTML &amp; CSS</li>
+                  <li>RWD</li>
+                </ul>
+              </div>
+              <p class="work__desc">Fully responsive landing page raising awareness about ocean conservation — designed and coded from scratch for a BA HTML &amp; CSS course.</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="work work--interactive" data-work data-glow="#3a3b3c">
+            <a class="work__frame" href="project-03.html" aria-label="Open FTBL ZONE">
+              <div class="work__glow" aria-hidden="true"></div>
+              <div class="work__media">
+                <img class="work__thumb" src="../assets/works/ftbl-zone/thumbnail.jpg" alt="FTBL ZONE — monogram and goal net identity" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="work__cta">Open <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+            <div class="work__meta">
+              <div class="work__head">
+                <h2 class="work__title"><a class="work__link" href="project-03.html">FTBL ZONE</a></h2>
+                <ul class="tags">
+                  <li>Branding</li>
+                  <li>Print</li>
+                  <li>Commercial</li>
+                </ul>
+              </div>
+              <p class="work__desc">Commercial brand identity for football training academy FTBL ZONE — a dynamic monogram and print system built for individual skill coaching.</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="work work--interactive" data-work data-glow="#00a964">
+            <a class="work__frame" href="project-04.html" aria-label="Open Fundacja Podlasie">
+              <div class="work__glow" aria-hidden="true"></div>
+              <div class="work__media">
+                <img class="work__thumb" src="../assets/works/fundacja-podlasie/01%20%C2%B7%20Fundacja%20Podlasie.png" alt="Fundacja Podlasie — smiling four-leaf clover symbol" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="work__cta">Open <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+            <div class="work__meta">
+              <div class="work__head">
+                <h2 class="work__title"><a class="work__link" href="project-04.html">Fundacja Podlasie</a></h2>
+                <ul class="tags">
+                  <li>Identity</li>
+                  <li>Volunteer</li>
+                  <li>Social Media</li>
+                </ul>
+              </div>
+              <p class="work__desc">Visual identity with a smile created as volunteer work for Fundacja Podlasie (2025 – Present). As an active volunteer, I help the foundation with graphics, social media and technology — website coming soon.</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="work work--nda" data-work>
+            <div class="work__frame">
+              <div class="work__media">
+                <img class="work__thumb" src="../assets/works/project-06-nda.svg" alt="Confidential projects — grayed NDA placeholder" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="work__badge">NDA</span>
+              </div>
+            </div>
+            <div class="work__meta">
+              <div class="work__head">
+                <h2 class="work__title">NDA Projects</h2>
+                <ul class="tags">
+                  <li>NDA</li>
+                  <li>UI/UX</li>
+                  <li>Internal tools</li>
+                </ul>
+              </div>
+              <p class="work__desc">Selected projects covered by a non-disclosure agreement. Happy to walk through parts of the process during a conversation.</p>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <p class="site-footer__years">2020 – Present</p>
+      <ul class="site-footer__social" aria-label="Social media">
+        <!-- TODO: replace with real profile URLs -->
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Netlify / Cloudflare Pages headers (ignored by hosts that don't support it).
+# Fonts and images never change under the same name -> cache for a year.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+# CSS/JS keep stable names, so revalidate (cheap 304) until you add hashed filenames.
+/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

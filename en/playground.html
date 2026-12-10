@@ -1,0 +1,148 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Playground — colour_not_found</title>
+  <meta name="description" content="Self-initiated, interactive experiments.">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b44747'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/playground.css">
+  <script defer src="../js/site.js"></script>
+  <script defer src="../js/colour.js"></script>
+  <script defer src="../js/playground.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+
+    <header class="site-header" data-header>
+      <a class="logo" href="index.html" aria-label="colour_not_found — home" data-logo>colour_not_found</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" data-menu-toggle>
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <div class="site-menu" id="site-menu" data-site-menu>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="playground.html" aria-current="page">Playground</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li class="contact">
+            <button class="nav-link" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="contact-pop" data-contact-toggle>Contact</button>
+            <div class="contact-pop" id="contact-pop" role="dialog" aria-label="Contact" data-open="false" data-contact-pop>
+              <p class="contact-pop__label">Get in touch</p>
+              <div class="contact-pop__row">
+                <a href="mailto:colournotfound@proton.me" data-contact-email>colournotfound@proton.me</a>
+                <button class="chip" type="button" data-copy="colournotfound@proton.me" data-label-copied="Copied">Copy</button>
+              </div>
+              <div class="contact-pop__row">
+                <a href="#">Behance</a>
+                <span aria-hidden="true">↗</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <a href="../playground.html" lang="pl" hreflang="pl">PL</a>
+          <a href="playground.html" lang="en" hreflang="en" aria-current="true">EN</a>
+    </div>
+      </div>
+    </header>
+
+    <main id="main" class="playground">
+      <div class="playground__intro">
+        <h1 class="playground__title">Playground</h1>
+        <p class="playground__lede">Self-initiated projects and experiments.</p>
+      </div>
+
+      <!--
+        Each .play is one interactive project built in Google AI Studio.
+        Clicking the card opens the project in the same tab: put the deployed
+        app URL in the href of the card link (and the title link).
+      -->
+      <ul class="playground__list">
+        <li>
+          <article class="play" data-play data-glow="#df6248">
+            <a class="play__frame" href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener" aria-label="Open Klangform">
+              <div class="play__glow"></div>
+              <div class="play__stage">
+                <img class="play__thumb" src="../assets/projects/klangform_thumbnail.png" alt="Klangform — interactive audio-visual experiment" width="1000" height="1000" fetchpriority="high" decoding="async">
+                <span class="play__cta">Open <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+            <div class="play__meta">
+              <h2 class="play__name"><a href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener">Klangform</a></h2>
+              <ul class="tags"><li>Interactive</li><li>Google AI Studio</li><li>Self-initiated</li></ul>
+              <p class="play__desc">Placeholder description — what it is, what to try, what it was made with.</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="play" data-play data-glow="#168bf0">
+            <a class="play__frame" href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener" aria-label="Open Kinetype">
+              <div class="play__glow"></div>
+              <div class="play__stage">
+                <img class="play__thumb" src="../assets/projects/kinetype_thumbnail.png" alt="Kinetype — vector motion system" width="1000" height="1000" loading="lazy" decoding="async">
+                <span class="play__cta">Open <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+            <div class="play__meta">
+              <h2 class="play__name"><a href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener">Kinetype</a></h2>
+              <ul class="tags"><li>Interactive</li><li>Google AI Studio</li><li>Self-initiated</li></ul>
+              <p class="play__desc">Vector motion system — placeholder description for what it does and what to try.</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="play" data-play data-glow="#c8cbc9">
+            <a class="play__frame" href="klika-pro.html" aria-label="Open Klika.Pro — Reset the Grid">
+              <div class="play__glow"></div>
+              <div class="play__stage">
+                <img class="play__thumb" src="../assets/projects/Klika.Pro%20Playlist%20Cover/klika.pro-playlist_cover.webp" alt="Klika.Pro — Reset the Grid winning router playlist cover" width="1600" height="1600" loading="lazy" decoding="async">
+                <span class="play__cta">Open <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+            <div class="play__meta">
+              <h2 class="play__name"><a href="klika-pro.html">Klika.Pro — Reset the Grid</a></h2>
+              <ul class="tags"><li>Cover Art</li><li>Contest Winner</li><li>Figma Make</li></ul>
+              <p class="play__desc">Winning playlist cover for Klika.Pro Season 1 (“Reset the Grid”) — starring the humble router, plus a playable mini-game.</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="play" data-play data-glow="#2f6f7a">
+            <a class="play__frame" href="photo-dump.html" aria-label="Open Photo dump">
+              <div class="play__glow"></div>
+              <div class="play__stage">
+                <img class="play__thumb" src="../assets/photos/02.webp" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+                <span class="play__cta">View photos <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+            <div class="play__meta">
+              <h2 class="play__name"><a href="photo-dump.html">Photo dump</a></h2>
+              <ul class="tags"><li>Photography</li><li>Gallery</li></ul>
+              <p class="play__desc">A small, unfiltered selection of frames. The rest lives on Instagram.</p>
+            </div>
+          </article>
+        </li>
+      </ul>
+
+    </main>
+
+    <footer class="site-footer">
+      <p class="site-footer__years">2020 – Present</p>
+      <ul class="site-footer__social" aria-label="Social media">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>

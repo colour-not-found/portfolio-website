@@ -1,0 +1,229 @@
+/* ==========================================================================
+   Project detail / case-study page
+   Reuses dominant-colour hero glow (js/home.js) and lightbox (css/photos.css + js/gallery.js)
+   ========================================================================== */
+
+.project {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding: var(--space-6) var(--gutter) var(--space-9);
+}
+
+.project__back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink-muted);
+}
+.project__back:hover {
+  color: var(--color-ink);
+}
+
+.project__header {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-4) 0 var(--space-7);
+}
+
+.project__title {
+  font-size: var(--text-display);
+  font-weight: var(--weight-black);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.02em;
+}
+
+.project__lead {
+  margin-top: var(--space-2);
+  font-size: clamp(19px, 2.5vw, 28px);
+  font-weight: var(--weight-medium);
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  max-width: 42ch;
+}
+
+/* ---- Hero 16:9 frame with dominant-colour glow ------------------------- */
+.project__hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  isolation: isolate;
+  margin-bottom: var(--space-8);
+}
+
+.project__glow {
+  position: absolute;
+  inset: 4% 1.5% 8%;
+  z-index: 0;
+  border-radius: var(--radius-card);
+  background: var(--glow, var(--glow-fallback));
+  box-shadow: 0 12px var(--glow-blur) var(--glow, var(--glow-fallback));
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.project__hero-media {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--glow, var(--glow-fallback));
+}
+.project__hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-width: none;
+}
+
+/* ---- Case study facts & extended description --------------------------- */
+.project__body {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: var(--space-7);
+  margin-bottom: var(--space-8);
+}
+
+.project__facts {
+  display: grid;
+  gap: var(--space-2);
+  font-size: 15px;
+  align-self: start;
+}
+.project__facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-2);
+  border-bottom: 1px solid var(--color-ink-faint);
+}
+.project__facts dt {
+  font-weight: var(--weight-medium);
+}
+.project__facts dd {
+  margin: 0;
+  color: var(--color-ink-muted);
+  text-align: right;
+}
+
+.project__prose {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 62ch;
+}
+.project__prose h2 {
+  font-size: 18px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.01em;
+  margin-top: var(--space-3);
+}
+.project__prose h2:first-child {
+  margin-top: 0;
+}
+.project__prose p {
+  color: var(--color-ink);
+}
+.project__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+.project__live {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--tap-target);
+  padding: 0 var(--space-5);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  color: var(--color-paper);
+  background: var(--color-ink);
+  border-radius: var(--radius-pill);
+  transition: transform var(--dur-base) var(--ease-out), opacity var(--dur-fast);
+}
+.project__live--ghost {
+  color: var(--color-ink);
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--color-ink);
+}
+.project__live:hover {
+  transform: translateY(-1px);
+  opacity: 0.88;
+}
+
+/* ---- Additional project images (single column, one under another) ------- */
+.project__gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+.project__shot {
+  aspect-ratio: 16 / 9;
+}
+.project__shot--full {
+  aspect-ratio: auto;
+}
+.project__shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.project__shot--full img {
+  height: auto;
+}
+
+/* ---- Bottom next-project bar ------------------------------------------- */
+.project__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-9);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-ink-faint);
+}
+.project__nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--tap-target);
+  font-weight: var(--weight-semibold);
+}
+.project__nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.project__next {
+  font-size: clamp(18px, 2.2vw, 24px);
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 900px) {
+  .project__hero {
+    margin-bottom: var(--space-9);
+  }
+  .project__body {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+    margin-bottom: var(--space-9);
+  }
+  .project__facts {
+    grid-column: 1 / span 2;
+  }
+  .project__prose {
+    grid-column: 3 / span 4;
+  }
+  .project__gallery {
+    gap: var(--space-7);
+  }
+}

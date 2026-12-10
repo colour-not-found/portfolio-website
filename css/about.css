@@ -1,0 +1,75 @@
+﻿/* About — text only */
+.about {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding: var(--space-8) var(--gutter) var(--space-9);
+}
+
+.about__title {
+  font-size: var(--text-display);
+  font-weight: var(--weight-black);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-7);
+}
+
+.about__intro { display: grid; gap: var(--space-6); margin-bottom: var(--space-9); }
+.about__lead {
+  font-size: var(--text-lead);
+  font-weight: var(--weight-medium);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  max-width: 26ch;
+}
+
+.prose { display: grid; gap: var(--space-4); max-width: 60ch; }
+.prose strong { font-weight: var(--weight-semibold); }
+.muted { color: var(--color-ink-muted); }
+
+/* ---- CV blocks (experience / skills) ----------------------------------- */
+.cv + .cv { margin-top: var(--space-9); }
+
+.cv__title {
+  padding-bottom: var(--space-3);
+  margin-bottom: var(--space-5);
+  font-size: var(--text-lead);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  border-bottom: 1px solid var(--color-ink);
+}
+
+.cv__list { display: grid; gap: var(--space-6); }
+.cv__item { display: grid; gap: var(--space-2); font-size: 15px; line-height: 1.5; }
+.cv__when { font-variant-numeric: tabular-nums; color: var(--color-ink-muted); font-size: var(--text-label); }
+.cv__what h3, .skills h3 { font-size: var(--text-label); font-weight: var(--weight-semibold); line-height: 1.4; }
+.cv__what p, .skills p { color: var(--color-ink-muted); }
+
+.cv__points { display: grid; gap: var(--space-2); margin-top: var(--space-1); }
+.cv__points li { position: relative; padding-left: var(--space-4); }
+.cv__points li::before { content: "•"; position: absolute; left: 0; }
+
+.skills { display: grid; gap: var(--space-5); font-size: 15px; line-height: 1.5; }
+
+@media (min-width: 600px) {
+  .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+}
+
+@media (min-width: 900px) {
+  .about__intro,
+  .cv__list--timeline .cv__item {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .about__intro { row-gap: 0; align-items: start; }
+  .about__lead { grid-column: 1 / span 3; }
+  .about__text { grid-column: 4 / span 3; }
+
+  .cv__list--timeline .cv__item { gap: 0 var(--grid-gap); }
+  .cv__list--timeline .cv__item .cv__when { grid-column: 1; }
+  .cv__list--timeline .cv__item .cv__what { grid-column: 2 / span 2; }
+  .cv__list--timeline .cv__item .cv__points { grid-column: 4 / span 3; margin-top: 0; }
+
+  .skills { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#6a5a7a"/>
+  <circle cx="600" cy="750" r="200" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="8"/>
+  <text x="600" y="1040" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="600" fill="#fff" fill-opacity="0.7">Photo 06 placeholder</text>
+</svg>
+
