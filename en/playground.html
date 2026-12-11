@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -6,9 +6,13 @@
   <title>Playground — colour_not_found</title>
   <meta name="description" content="Self-initiated, interactive experiments.">
   <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Playground — colour_not_found">
+  <meta property="og:description" content="Self-initiated, interactive experiments.">
+  <meta property="og:image" content="../assets/works/kosmiczny-zakatek/thumbnail.webp">
 
   <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b44747'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='16' fill='%23fff'%3Ec_%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../css/site.css">
   <link rel="stylesheet" href="../css/playground.css">
   <script defer src="../js/site.js"></script>
@@ -27,7 +31,7 @@
       <div class="site-menu" id="site-menu" data-site-menu>
       <nav class="site-nav" aria-label="Primary">
         <ul>
-          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="index.html">Projects</a></li>
           <li><a class="nav-link" href="playground.html" aria-current="page">Playground</a></li>
           <li><a class="nav-link" href="about.html">About</a></li>
           <li class="contact">
@@ -56,79 +60,78 @@
     <main id="main" class="playground">
       <div class="playground__intro">
         <h1 class="playground__title">Playground</h1>
-        <p class="playground__lede">Self-initiated projects and experiments.</p>
+        <p class="playground__lede">Self-initiated projects, experiments, and after-hours ideas.</p>
       </div>
 
       <!--
-        Each .play is one interactive project built in Google AI Studio.
-        Clicking the card opens the project in the same tab: put the deployed
-        app URL in the href of the card link (and the title link).
+        Each .play is one self-initiated project.
+        Clicking anywhere on the card opens it via the stretched .play__link.
       -->
       <ul class="playground__list">
         <li>
           <article class="play" data-play data-glow="#df6248">
-            <a class="play__frame" href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener" aria-label="Open Klangform">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="../assets/projects/klangform_thumbnail.png" alt="Klangform — interactive audio-visual experiment" width="1000" height="1000" fetchpriority="high" decoding="async">
-                <span class="play__cta">Open <span aria-hidden="true">↗</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener">Klangform</a></h2>
+              <h2 class="play__name"><a class="play__link" href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener">Klangform</a></h2>
               <ul class="tags"><li>Interactive</li><li>Google AI Studio</li><li>Self-initiated</li></ul>
-              <p class="play__desc">Placeholder description — what it is, what to try, what it was made with.</p>
+              <p class="play__desc">An interactive geometric music sequencer in the browser — an audio-visual experiment exploring sound, rhythm, and form, built with Google AI Studio.</p>
+              <span class="card-cta" aria-hidden="true">Open <span class="card-cta__arrow card-cta__arrow--ext">↗</span></span>
             </div>
           </article>
         </li>
 
         <li>
           <article class="play" data-play data-glow="#168bf0">
-            <a class="play__frame" href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener" aria-label="Open Kinetype">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="../assets/projects/kinetype_thumbnail.png" alt="Kinetype — vector motion system" width="1000" height="1000" loading="lazy" decoding="async">
-                <span class="play__cta">Open <span aria-hidden="true">↗</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener">Kinetype</a></h2>
+              <h2 class="play__name"><a class="play__link" href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener">Kinetype</a></h2>
               <ul class="tags"><li>Interactive</li><li>Google AI Studio</li><li>Self-initiated</li></ul>
-              <p class="play__desc">Vector motion system — placeholder description for what it does and what to try.</p>
+              <p class="play__desc">An interactive vector motion and kinetic typography playground — experimenting with real-time motion parameters, built with Google AI Studio.</p>
+              <span class="card-cta" aria-hidden="true">Open <span class="card-cta__arrow card-cta__arrow--ext">↗</span></span>
             </div>
           </article>
         </li>
 
         <li>
           <article class="play" data-play data-glow="#c8cbc9">
-            <a class="play__frame" href="klika-pro.html" aria-label="Open Klika.Pro — Reset the Grid">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="../assets/projects/Klika.Pro%20Playlist%20Cover/klika.pro-playlist_cover.webp" alt="Klika.Pro — Reset the Grid winning router playlist cover" width="1600" height="1600" loading="lazy" decoding="async">
-                <span class="play__cta">Open <span aria-hidden="true">→</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="klika-pro.html">Klika.Pro — Reset the Grid</a></h2>
+              <h2 class="play__name"><a class="play__link" href="klika-pro.html">Klika.Pro — Reset the Grid</a></h2>
               <ul class="tags"><li>Cover Art</li><li>Contest Winner</li><li>Figma Make</li></ul>
               <p class="play__desc">Winning playlist cover for Klika.Pro Season 1 (“Reset the Grid”) — starring the humble router, plus a playable mini-game.</p>
+              <span class="card-cta" aria-hidden="true">View project <span class="card-cta__arrow">→</span></span>
             </div>
           </article>
         </li>
 
         <li>
           <article class="play" data-play data-glow="#2f6f7a">
-            <a class="play__frame" href="photo-dump.html" aria-label="Open Photo dump">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="../assets/photos/02.webp" alt="" width="1600" height="1067" loading="lazy" decoding="async">
-                <span class="play__cta">View photos <span aria-hidden="true">→</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="photo-dump.html">Photo dump</a></h2>
+              <h2 class="play__name"><a class="play__link" href="photo-dump.html">Photo dump</a></h2>
               <ul class="tags"><li>Photography</li><li>Gallery</li></ul>
-              <p class="play__desc">A small, unfiltered selection of frames. The rest lives on Instagram.</p>
+              <p class="play__desc">A small, unfiltered selection of frames — more coming soon.</p>
+              <span class="card-cta" aria-hidden="true">View photos <span class="card-cta__arrow">→</span></span>
             </div>
           </article>
         </li>

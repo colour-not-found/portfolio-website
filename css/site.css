@@ -643,6 +643,42 @@ html.has-menu-open {
   margin-right: var(--space-2);
 }
 
+/* ---- Bordered pill card CTA (Home & Playground) ------------------------ */
+.card-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  gap: 8px;
+  min-height: 40px;
+  margin-top: var(--space-2);
+  padding-inline: var(--space-4);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+  border-radius: var(--radius-pill);
+  box-shadow: inset 0 0 0 1px var(--color-ink-faint);
+  transition:
+    background var(--dur-fast),
+    color var(--dur-fast),
+    box-shadow var(--dur-fast);
+}
+.card-cta__arrow {
+  display: inline-block;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.inline-link {
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  transition: opacity var(--dur-fast);
+}
+.inline-link:hover {
+  opacity: 0.7;
+}
+
 /* ---- Footer ------------------------------------------------------------ */
 .site-footer {
   position: relative;
@@ -750,6 +786,20 @@ html.has-menu-open {
   }
   .cursor[data-down="true"] .cursor__trail-dot {
     transform: scale(0.95);
+  }
+
+  /* Native <dialog> renders in the browser top layer above z-index: 9999;
+     restore the system pointer inside open dialogs so it never disappears. */
+  html.has-dialog-open .cursor {
+    opacity: 0 !important;
+  }
+  html.has-cursor dialog[open],
+  html.has-cursor dialog[open] * {
+    cursor: auto !important;
+  }
+  html.has-cursor dialog[open] button,
+  html.has-cursor dialog[open] a {
+    cursor: pointer !important;
   }
 }
 

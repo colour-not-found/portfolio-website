@@ -27,7 +27,10 @@
 
   function open(i) {
     show(i);
-    if (!dlg.open) dlg.showModal();
+    if (!dlg.open) {
+      document.documentElement.classList.add("has-dialog-open");
+      dlg.showModal();
+    }
   }
 
   links.forEach(function (a, i) {
@@ -60,5 +63,8 @@
     if (Math.abs(dx) > 50) show(index + (dx < 0 ? 1 : -1));
   }, { passive: true });
 
-  dlg.addEventListener("close", function () { img.removeAttribute("src"); });
+  dlg.addEventListener("close", function () {
+    document.documentElement.classList.remove("has-dialog-open");
+    img.removeAttribute("src");
+  });
 })();

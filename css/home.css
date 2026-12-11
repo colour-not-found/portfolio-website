@@ -62,6 +62,9 @@
   display: grid;
   gap: var(--space-4);
 }
+.work--interactive {
+  cursor: pointer;
+}
 
 /* ---- Panoramic 16:9 thumbnail + dominant-colour glow ------------------- */
 .work__frame {
@@ -102,28 +105,7 @@
   transition: transform var(--dur-slow) var(--ease-out);
 }
 
-.work__cta {
-  position: absolute;
-  right: var(--space-3);
-  bottom: var(--space-3);
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  padding: 0 14px;
-  font-size: 13px;
-  font-weight: var(--weight-medium);
-  white-space: nowrap;
-  color: var(--color-ink);
-  background: rgb(255 255 255 / 0.9);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  border-radius: var(--radius-pill);
-  transition: transform var(--dur-base) var(--ease-out), background var(--dur-fast);
-}
-
-/* Hover / focus interactivity across the whole card (matching Playground) */
+/* Hover / focus interactivity across the whole card */
 .work--interactive:hover .work__glow,
 .work--interactive:focus-within .work__glow {
   opacity: 0.8;
@@ -132,16 +114,19 @@
 .work--interactive:focus-within .work__thumb {
   transform: scale(1.035);
 }
-.work--interactive:hover .work__cta,
-.work--interactive:focus-within .work__cta {
-  transform: scale(1.05);
-  background: #fff;
+.work--interactive:hover .card-cta,
+.work--interactive:focus-within .card-cta {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  box-shadow: inset 0 0 0 1px var(--color-ink);
+}
+.work--interactive:hover .card-cta__arrow,
+.work--interactive:focus-within .card-cta__arrow {
+  transform: translateX(3px);
 }
 
 /* ---- Title, labels & short description --------------------------------- */
 .work__meta {
-  position: relative;
-  z-index: 2;
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
@@ -160,17 +145,25 @@
   letter-spacing: -0.015em;
 }
 
-/* Stretched link over .work__meta so clicking tags/description opens the project too */
+/* Stretched link over the entire .work card (photo + text + tertiary button) */
 .work__link::after {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 3;
+}
+.work--interactive:has(.work__link:focus-visible) .work__media {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 4px;
 }
 .work--interactive:hover .work__link,
 .work__link:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1.5px;
+}
+.work__link:focus-visible {
+  outline: none;
 }
 
 .work__desc {
@@ -238,12 +231,5 @@
   .work__meta {
     grid-column: 5 / span 2;
     gap: var(--space-3);
-  }
-  .work__cta {
-    right: var(--space-4);
-    bottom: var(--space-4);
-    min-height: 40px;
-    padding: 0 16px;
-    font-size: 14px;
   }
 }

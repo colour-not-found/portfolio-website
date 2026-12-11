@@ -1,15 +1,19 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Playground — colour_not_found</title>
+  <title>Szuflada — colour_not_found</title>
   <meta name="description" content="Projekty własne i interaktywne eksperymenty.">
   <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Szuflada — colour_not_found">
+  <meta property="og:description" content="Projekty własne i interaktywne eksperymenty.">
+  <meta property="og:image" content="assets/works/kosmiczny-zakatek/thumbnail.webp">
 
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-polish.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b44747'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='16' fill='%23fff'%3Ec_%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/site.css">
   <link rel="stylesheet" href="css/playground.css">
   <script defer src="js/site.js"></script>
@@ -28,8 +32,8 @@
       <div class="site-menu" id="site-menu" data-site-menu>
       <nav class="site-nav" aria-label="Główna nawigacja">
         <ul>
-          <li><a class="nav-link" href="index.html">Home</a></li>
-          <li><a class="nav-link" href="playground.html" aria-current="page">Playground</a></li>
+          <li><a class="nav-link" href="index.html">Projekty</a></li>
+          <li><a class="nav-link" href="playground.html" aria-current="page">Szuflada</a></li>
           <li><a class="nav-link" href="about.html">O mnie</a></li>
           <li class="contact">
             <button class="nav-link" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="contact-pop" data-contact-toggle>Kontakt</button>
@@ -56,80 +60,79 @@
 
     <main id="main" class="playground">
       <div class="playground__intro">
-        <h1 class="playground__title">Playground</h1>
-        <p class="playground__lede">Projekty własne i eksperymenty.</p>
+        <h1 class="playground__title">Szuflada</h1>
+        <p class="playground__lede">Projekty własne, eksperymenty i pomysły robione po godzinach.</p>
       </div>
 
       <!--
-        Each .play is one interactive project built in Google AI Studio.
-        Clicking the card opens the project in the same tab: put the deployed
-        app URL in the href of the card link (and the title link).
+        Each .play is one self-initiated project.
+        Clicking anywhere on the card opens it via the stretched .play__link.
       -->
       <ul class="playground__list">
         <li>
           <article class="play" data-play data-glow="#df6248">
-            <a class="play__frame" href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener" aria-label="Otwórz Klangform">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="assets/projects/klangform_thumbnail.png" alt="Klangform — interaktywny eksperyment" width="1000" height="1000" fetchpriority="high" decoding="async">
-                <span class="play__cta">Otwórz <span aria-hidden="true">↗</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener">Klangform</a></h2>
+              <h2 class="play__name"><a class="play__link" href="https://klangform.colournotfound.workers.dev/" target="_blank" rel="noopener">Klangform</a></h2>
               <ul class="tags"><li>Interaktywne</li><li>Google AI Studio</li><li>Projekt własny</li></ul>
-              <p class="play__desc">Tekst zastępczy — czym jest projekt, co warto wypróbować i w czym powstał.</p>
+              <p class="play__desc">Interaktywny, geometryczny sekwencer muzyczny w przeglądarce — eksperyment łączący dźwięk, rytm i formę, zbudowany w Google AI Studio.</p>
+              <span class="card-cta" aria-hidden="true">Otwórz <span class="card-cta__arrow card-cta__arrow--ext">↗</span></span>
             </div>
           </article>
         </li>
 
         <li>
           <article class="play" data-play data-glow="#168bf0">
-            <a class="play__frame" href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener" aria-label="Otwórz Kinetype">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="assets/projects/kinetype_thumbnail.png" alt="Kinetype — system ruchu wektorowego" width="1000" height="1000" loading="lazy" decoding="async">
-                <span class="play__cta">Otwórz <span aria-hidden="true">↗</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener">Kinetype</a></h2>
+              <h2 class="play__name"><a class="play__link" href="https://kinetype.colournotfound.workers.dev/" target="_blank" rel="noopener">Kinetype</a></h2>
               <ul class="tags"><li>Interaktywne</li><li>Google AI Studio</li><li>Projekt własny</li></ul>
-              <p class="play__desc">System ruchu wektorowego — opis zastępczy projektu interaktywnego.</p>
+              <p class="play__desc">Interaktywny generator kinetycznej typografii i ruchu wektorowego — eksperyment z parametrami animacji w czasie rzeczywistym, zbudowany w Google AI Studio.</p>
+              <span class="card-cta" aria-hidden="true">Otwórz <span class="card-cta__arrow card-cta__arrow--ext">↗</span></span>
             </div>
           </article>
         </li>
 
         <li>
           <article class="play" data-play data-glow="#c8cbc9">
-            <a class="play__frame" href="klika-pro.html" aria-label="Otwórz Klika.Pro — Reset the Grid">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="assets/projects/Klika.Pro%20Playlist%20Cover/klika.pro-playlist_cover.webp" alt="Klika.Pro — Reset the Grid, zwycięska okładka playlisty" width="1600" height="1600" loading="lazy" decoding="async">
-                <span class="play__cta">Otwórz <span aria-hidden="true">→</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="klika-pro.html">Klika.Pro — Reset the Grid</a></h2>
+              <h2 class="play__name"><a class="play__link" href="klika-pro.html">Klika.Pro — Reset the Grid</a></h2>
               <ul class="tags"><li>Okładka</li><li>Zwycięzca</li><li>Figma Make</li></ul>
               <p class="play__desc">Zwycięska okładka playlisty na pierwszy sezon Klika.Pro („Reset the Grid”) — z routerem w roli głównej i małą grą w Figma Make.</p>
+              <span class="card-cta" aria-hidden="true">Zobacz projekt <span class="card-cta__arrow">→</span></span>
             </div>
           </article>
         </li>
 
         <li>
           <article class="play" data-play data-glow="#2f6f7a">
-            <a class="play__frame" href="photo-dump.html" aria-label="Otwórz Photo dump">
-              <div class="play__glow"></div>
+            <div class="play__frame">
+              <div class="play__glow" aria-hidden="true"></div>
               <div class="play__stage">
                 <img class="play__thumb" src="assets/photos/02.webp" alt="" width="1600" height="1067" loading="lazy" decoding="async">
-                <span class="play__cta">Zobacz zdjęcia <span aria-hidden="true">→</span></span>
               </div>
-            </a>
+            </div>
             <div class="play__meta">
-              <h2 class="play__name"><a href="photo-dump.html">Photo dump</a></h2>
+              <h2 class="play__name"><a class="play__link" href="photo-dump.html">Photo dump</a></h2>
               <ul class="tags"><li>Fotografia</li><li>Galeria</li></ul>
-              <p class="play__desc">Mała, nieprzefiltrowana selekcja kadrów. Reszta jest na Instagramie.</p>
+              <p class="play__desc">Mała, nieprzefiltrowana selekcja kadrów — więcej wkrótce.</p>
+              <span class="card-cta" aria-hidden="true">Zobacz zdjęcia <span class="card-cta__arrow">→</span></span>
             </div>
           </article>
         </li>

@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pl">
 <head>
   <meta charset="utf-8">
@@ -6,10 +6,14 @@
   <title>Photo dump — colour_not_found</title>
   <meta name="description" content="Mała, nieprzefiltrowana selekcja zdjęć.">
   <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Photo dump — colour_not_found">
+  <meta property="og:description" content="Mała, nieprzefiltrowana selekcja zdjęć.">
+  <meta property="og:image" content="assets/photos/02.webp">
 
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-polish.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b44747'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='16' fill='%23fff'%3Ec_%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/site.css">
   <link rel="stylesheet" href="css/photos.css">
   <script defer src="js/site.js"></script>
@@ -28,8 +32,8 @@
       <div class="site-menu" id="site-menu" data-site-menu>
       <nav class="site-nav" aria-label="Główna nawigacja">
         <ul>
-          <li><a class="nav-link" href="index.html">Home</a></li>
-          <li><a class="nav-link" href="playground.html" aria-current="page">Playground</a></li>
+          <li><a class="nav-link" href="index.html">Projekty</a></li>
+          <li><a class="nav-link" href="playground.html" aria-current="page">Szuflada</a></li>
           <li><a class="nav-link" href="about.html">O mnie</a></li>
           <li class="contact">
             <button class="nav-link" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="contact-pop" data-contact-toggle>Kontakt</button>
@@ -55,81 +59,74 @@
     </header>
 
     <main id="main" class="photos">
-      <a class="photos__back" href="playground.html"><span aria-hidden="true">←</span> Playground</a>
+      <a class="photos__back" href="playground.html"><span aria-hidden="true">←</span> Szuflada</a>
       <div class="photos__intro">
         <h1 class="photos__title">Photo dump</h1>
-        <p class="photos__lede">Mała, nieprzefiltrowana selekcja kadrów. Reszta jest na Instagramie.</p>
+        <p class="photos__lede">Mała, nieprzefiltrowana selekcja kadrów — więcej wkrótce.</p>
       </div>
 
-      <!--
-        Add photos as <li><a class="photo" href="FULL-SIZE"><img src="THUMB" width height ...></a></li>.
-        Real photos: export AVIF/WebP (≈1600 px long side for the viewer, ≈800 px for the grid),
-        keep width/height set, and keep loading="lazy" on everything below the first row.
-      -->
       <ul class="photos__grid">
         <li>
           <a class="photo" href="assets/photos/01.webp">
-            <img src="assets/photos/01.webp" alt="Zdjęcie 1" fetchpriority="high" decoding="async">
+            <img src="assets/photos/01.webp" alt="Zdjęcie 1" width="1400" height="1400" fetchpriority="high" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/02.webp">
-            <img src="assets/photos/02.webp" alt="Zdjęcie 2" fetchpriority="high" decoding="async">
+            <img src="assets/photos/02.webp" alt="Zdjęcie 2" width="1400" height="2100" fetchpriority="high" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/03.webp">
-            <img src="assets/photos/03.webp" alt="Zdjęcie 3" loading="lazy" decoding="async">
+            <img src="assets/photos/03.webp" alt="Zdjęcie 3" width="1400" height="1400" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/04.webp">
-            <img src="assets/photos/04.webp" alt="Zdjęcie 4" loading="lazy" decoding="async">
+            <img src="assets/photos/04.webp" alt="Zdjęcie 4" width="1400" height="788" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/05.webp">
-            <img src="assets/photos/05.webp" alt="Zdjęcie 5" loading="lazy" decoding="async">
+            <img src="assets/photos/05.webp" alt="Zdjęcie 5" width="1400" height="933" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/06.webp">
-            <img src="assets/photos/06.webp" alt="Zdjęcie 6" loading="lazy" decoding="async">
+            <img src="assets/photos/06.webp" alt="Zdjęcie 6" width="1400" height="933" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/07.webp">
-            <img src="assets/photos/07.webp" alt="Zdjęcie 7" loading="lazy" decoding="async">
+            <img src="assets/photos/07.webp" alt="Zdjęcie 7" width="1400" height="2100" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/08.webp">
-            <img src="assets/photos/08.webp" alt="Zdjęcie 8" loading="lazy" decoding="async">
+            <img src="assets/photos/08.webp" alt="Zdjęcie 8" width="1400" height="2100" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/09.webp">
-            <img src="assets/photos/09.webp" alt="Zdjęcie 9" loading="lazy" decoding="async">
+            <img src="assets/photos/09.webp" alt="Zdjęcie 9" width="1400" height="933" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/10.webp">
-            <img src="assets/photos/10.webp" alt="Zdjęcie 10" loading="lazy" decoding="async">
+            <img src="assets/photos/10.webp" alt="Zdjęcie 10" width="1400" height="1961" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/11.webp">
-            <img src="assets/photos/11.webp" alt="Zdjęcie 11" loading="lazy" decoding="async">
+            <img src="assets/photos/11.webp" alt="Zdjęcie 11" width="1400" height="933" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="photo" href="assets/photos/12.webp">
-            <img src="assets/photos/12.webp" alt="Zdjęcie 12" loading="lazy" decoding="async">
+            <img src="assets/photos/12.webp" alt="Zdjęcie 12" width="1400" height="2100" loading="lazy" decoding="async">
           </a>
         </li>
       </ul>
-
-      <p class="photos__more"><a href="#">Resztę znajdziesz na Instagramie <span aria-hidden="true">↗</span></a></p>
     </main>
 
     <dialog class="lightbox" aria-label="Przeglądarka zdjęć" data-lightbox>

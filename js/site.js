@@ -279,6 +279,21 @@
       setContactOpen(!isContactOpen(), false);
     });
 
+    document.addEventListener("click", function (e) {
+      var opener = e.target && e.target.closest ? e.target.closest("[data-contact-open]") : null;
+      if (!opener) return;
+      e.preventDefault();
+      if (mq.matches) {
+        if (!isMenuOpen()) setMenuOpen(true, false);
+        setContactOpen(true, false);
+      } else {
+        setHeaderHidden(false);
+        setContactOpen(true, false);
+      }
+      var first = pop.querySelector("a, button");
+      if (first) first.focus({ preventScroll: true });
+    });
+
     document.addEventListener("pointerdown", function (e) {
       if (!mq.matches && isContactOpen() && !pop.contains(e.target) && !toggle.contains(e.target)) {
         setContactOpen(false, false);
@@ -432,7 +447,10 @@
     raf = 0;
     if (!visible || document.hidden) return;
 
-    var idle = now - lastMove > 500;
+    var sinceMove = now - lastMove;
+    if (sinceMove > 8000) return; // stop idle rAF loop after 8s of inactivity
+
+    var idle = sinceMove > 500;
     idleMix += ((idle ? 1 : 0) - idleMix) * 0.05;
 
     var t = now * 0.001;
