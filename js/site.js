@@ -500,3 +500,59 @@
   }
 })();
 
+/* 0.2s solid white right-to-left wipe when entering & leaving pages */
+(function () {
+  "use strict";
+
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (reduceMotion.matches) return;
+
+  var wipe = document.createElement("div");
+  wipe.className = "page-wipe";
+  wipe.setAttribute("aria-hidden", "true");
+  document.body.appendChild(wipe);
+
+  function reveal() {
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        wipe.dataset.state = "idle";
+      });
+    });
+  }
+
+  reveal();
+
+  window.addEventListener("pageshow", function (e) {
+    if (e.persisted) wipe.dataset.state = "idle";
+  });
+
+  var leaving = false;
+  document.addEventListener("click", function (e) {
+    if (leaving || e.defaultPrevented) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+
+    var link = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!link) return;
+    if (link.classList.contains("photo")) return; // lightbox handles .photo
+    if (link.target && link.target !== "_self") return;
+    if (link.hasAttribute("download")) return;
+
+    var raw = link.getAttribute("href");
+    if (!raw || raw.charAt(0) === "#" || raw.indexOf("mailto:") === 0 || raw.indexOf("tel:") === 0) return;
+
+    var dest;
+    try { dest = new URL(link.href, window.location.href); } catch (err) { return; }
+    if (dest.origin !== window.location.origin) return;
+    if (dest.pathname === window.location.pathname && dest.search === window.location.search && dest.hash) return;
+
+    e.preventDefault();
+    leaving = true;
+    wipe.dataset.state = "prepare";
+    void wipe.offsetWidth;
+    wipe.dataset.state = "leave";
+    setTimeout(function () {
+      window.location.href = dest.href;
+    }, 200);
+  });
+})();
+

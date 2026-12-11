@@ -606,6 +606,28 @@ html.has-menu-open {
   transform: translate(-50%, 0) scale(1);
 }
 
+/* ---- 0.2s white solid wipe between pages (right -> left) ------------- */
+.page-wipe {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: var(--color-paper);
+  pointer-events: none;
+  transform: translateX(0);
+  transition: transform 200ms var(--ease-out);
+  will-change: transform;
+}
+.page-wipe[data-state="idle"] {
+  transform: translateX(-100%);
+}
+.page-wipe[data-state="prepare"] {
+  transition: none;
+  transform: translateX(100%);
+}
+.page-wipe[data-state="leave"] {
+  transform: translateX(0);
+}
+
 /* ---- Tag list (Branding • UI/UX • Commercial) -------------------------- */
 .tags {
   display: flex;

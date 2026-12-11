@@ -19,22 +19,14 @@
 }
 .playground__intro { margin-bottom: var(--space-8); }
 
-.playground__list { display: grid; gap: var(--space-9); }
-
-@media (min-width: 1024px) {
-  .playground__list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--grid-gap);
-    row-gap: var(--space-9);
-  }
-}
+.playground__list { display: grid; gap: var(--space-8); }
 
 .play { display: grid; gap: var(--space-4); }
 
 .play__frame {
   position: relative;
   display: block;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 16 / 9;
   width: 100%;
   isolation: isolate;
 }
@@ -60,7 +52,13 @@
 }
 .play__thumb { width: 100%; height: 100%; object-fit: cover; max-width: none; }
 
-.play__meta { position: relative; z-index: 2; }
+.play__meta {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
 .play__frame:hover .play__glow,
 .play__frame:focus-visible .play__glow {
   opacity: 0.78;
@@ -88,7 +86,25 @@
 .play__frame:focus-visible .play__cta { transform: translateX(-50%) scale(1.06); }
 .play__thumb { transition: transform var(--dur-slow) var(--ease-out); }
 .play__frame:hover .play__thumb { transform: scale(1.04); }
-.play__name { font-size: var(--text-lead); font-weight: var(--weight-black); line-height: var(--leading-tight); letter-spacing: -0.01em; margin-bottom: var(--space-2); }
-.play__desc { margin-top: var(--space-3); max-width: 46ch; color: var(--color-ink-muted); font-size: 15px; }
-.play__name a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.play__name { font-size: clamp(19px, 2.2vw, 26px); font-weight: var(--weight-semibold); line-height: 1.22; letter-spacing: -0.015em; }
+.play__desc { max-width: 54ch; color: var(--color-ink-muted); font-size: 15px; line-height: 1.55; }
+.play__name a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+
+@media (min-width: 900px) {
+  .playground__list {
+    gap: var(--space-9);
+  }
+  .play {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: var(--space-6);
+    align-items: center;
+  }
+  .play__frame {
+    grid-column: 1 / span 4;
+  }
+  .play__meta {
+    grid-column: 5 / span 2;
+    gap: var(--space-3);
+  }
+}
 
